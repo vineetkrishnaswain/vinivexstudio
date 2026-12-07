@@ -1,6 +1,27 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+</style>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Vinivex Studio — thoughtful web design, development and creative services for your next big idea.">
@@ -14,24 +35,22 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="top">
-    <nav class="nav wrap" aria-label="Main navigation">
+    <nav class="wrap nav">
       <a class="brand" href="#top" aria-label="Vinivex Studio home">
         <img class="brand-image-placeholder" src="assets/logo-placeholder.svg" alt="Add your logo">
         <span>VINIVEX<span class="brand-light"> STUDIO</span></span>
       </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation"><span></span><span></span></button>
-      <div class="nav-links" id="nav-links">
-        <a href="#services">Services</a><a href="#work">Portfolio</a><a href="#about">About</a><a href="#faq">FAQs</a>
-        <a class="nav-cta" href="#contact">Get a quote <span aria-hidden="true">↗</span></a>
+      <div class="nav-links">
+        <a href="#services">Services</a> <a href="#work">Portfolio</a> <a href="#about">About</a> <a href="#faq">FAQs</a>
       </div>
     </nav>
   </header>
 
-  <main id="main">
+<main id="main">
     <section class="hero section wrap">
       <div class="hero-copy reveal">
         <div class="eyebrow"><span class="eyebrow-dot"></span> DIGITAL CREATIVE SERVICES</div>
-        <h1>Your vision.<br><span class="gradient-text">Our design.</span></h1>
+        <h1>Your vision.<br> <span class="gradient-text">Our design.</span></h1>
         <p class="hero-lede">Got an idea you’re excited about? Let’s turn it into something people notice, use and remember.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#services">Explore services <span>↗</span></a>
@@ -52,12 +71,12 @@
     </section>
 
     <section class="trust-strip wrap reveal">
-      <span>MADE FOR</span><b>CREATORS</b><i></i><b>STARTUPS</b><i></i><b>STUDENTS</b><i></i><b>GROWING BRANDS</b>
+      <span>MADE FOR</span> <b>CREATORS</b> <i></i> <b>STARTUPS</b> <i></i> <b>STUDENTS</b> <i></i> <b>GROWING BRANDS</b>
     </section>
 
     <section class="section wrap" id="services">
       <div class="section-heading reveal">
-        <div><div class="eyebrow">WHAT WE DO</div><h2>Creative services.<br><span class="muted">Clear outcomes.</span></h2></div>
+        <div><div class="eyebrow">WHAT WE DO</div><h2>Creative services.<br> <span class="muted">Clear outcomes.</span></h2></div>
         <p>Whether you’re starting a channel, building a brand or bringing a school or personal project to life, we’ll help you make it happen.</p>
       </div>
       <div class="service-grid">
@@ -73,7 +92,7 @@
 
     <section class="why-section">
       <div class="wrap section">
-        <div class="section-heading reveal"><div><div class="eyebrow">WHY VINIVEX</div><h2>Thoughtful work.<br><span class="muted">No one-size-fits-all.</span></h2></div><p>No confusing jargon or copy-paste solutions. Just a proper conversation about your idea, your audience and what you want to achieve.</p></div>
+        <div class="section-heading reveal"><div><div class="eyebrow">WHY VINIVEX</div><h2>Thoughtful work.<br> <span class="muted">No one-size-fits-all.</span></h2></div><p>No confusing jargon or copy-paste solutions. Just a proper conversation about your idea, your audience and what you want to achieve.</p></div>
         <div class="feature-grid">
           <div class="feature reveal"><span>01</span><div><h3>Made for your brief</h3><p>We shape the work around your goals, references and audience.</p></div></div>
           <div class="feature reveal"><span>02</span><div><h3>Clear communication</h3><p>Discuss the scope, price and expected delivery before work begins.</p></div></div>
@@ -84,17 +103,17 @@
     </section>
 
     <section class="section wrap" id="work">
-      <div class="section-heading reveal"><div><div class="eyebrow">SELECTED CONCEPTS</div><h2>A glimpse of<br><span class="muted">what's possible.</span></h2></div><p>We’re building our portfolio. These sample concepts show the kind of creative directions we can explore together.</p></div>
+      <div class="section-heading reveal"><div><div class="eyebrow">SELECTED CONCEPTS</div><h2>A glimpse of<br> <span class="muted">what's possible.</span></h2></div><p>We’re building our portfolio. These sample concepts show the kind of creative directions we can explore together.</p></div>
       <div class="work-grid">
         <article class="work-card work-one reveal"><div class="work-visual visual-one"><span class="visual-label">CONCEPT 01</span><div class="mock-window"><div class="mock-dots">● ● ●</div><div class="mock-title">Make your<br>next move.</div><div class="mock-line"></div></div></div><div class="work-meta"><div><h3>Digital presence</h3><p>Website design concept</p></div><span>01</span></div></article>
-        <article class="work-card work-two reveal"><div class="work-visual visual-two"><span class="visual-label">CONCEPT 02</span><div class="poster-type">CREATE<br><em>MORE.</em></div><div class="poster-circle"></div></div><div class="work-meta"><div><h3>Creator identity</h3><p>Graphic design concept</p></div><span>02</span></div></article>
-        <article class="work-card work-three reveal"><div class="work-visual visual-three"><span class="visual-label">CONCEPT 03</span><div class="thumb-shape">LEVEL<br><b>UP</b></div><div class="thumb-caption">A thumbnail concept</div></div><div class="work-meta"><div><h3>Video thumbnail</h3><p>Creator design concept</p></div><span>03</span></div></article>
+        <article class="work-card work-two reveal"><div class="work-visual visual-two"><span class="visual-label">CONCEPT 02</span><div class="poster-type">CREATE<br> <em>MORE.</em></div><div class="poster-circle"></div></div><div class="work-meta"><div><h3>Creator identity</h3><p>Graphic design concept</p></div><span>02</span></div></article>
+        <article class="work-card work-three reveal"><div class="work-visual visual-three"><span class="visual-label">CONCEPT 03</span><div class="thumb-shape">LEVEL<br> <b>UP</b></div><div class="thumb-caption">A thumbnail concept</div></div><div class="work-meta"><div><h3>Video thumbnail</h3><p>Creator design concept</p></div><span>03</span></div></article>
       </div>
     </section>
 
     <section class="process-section">
       <div class="wrap section">
-        <div class="section-heading reveal"><div><div class="eyebrow">HOW IT WORKS</div><h2>From first message<br><span class="muted">to final delivery.</span></h2></div><p>A simple process that keeps expectations clear at every stage.</p></div>
+        <div class="section-heading reveal"><div><div class="eyebrow">HOW IT WORKS</div><h2>From first message<br> <span class="muted">to final delivery.</span></h2></div><p>A simple process that keeps expectations clear at every stage.</p></div>
         <div class="process-list">
           <div class="process-step reveal"><span>01</span><div><h3>Tell us about your project</h3><p>Share the service you need, your goals and any references.</p></div><b>ENQUIRY</b></div>
           <div class="process-step reveal"><span>02</span><div><h3>Discuss scope and quotation</h3><p>We clarify requirements, price, timeline and revision expectations.</p></div><b>PLANNING</b></div>
@@ -108,12 +127,12 @@
     <section class="section wrap" id="about">
       <div class="about-panel reveal">
         <div class="about-mark"><span class="brand-mark large"><i></i><i></i><i></i></span><span>VX</span></div>
-        <div class="about-copy"><div class="eyebrow">ABOUT VINIVEX</div><h2>Good ideas deserve<br><span class="gradient-text">good execution.</span></h2><p>Vinivex Studio is an emerging creative service brand focused on digital experiences and visual content. We work with students, creators, startups and growing brands to turn project ideas into polished outcomes.</p><a href="#contact" class="text-link">Start a conversation <span>↗</span></a></div>
+        <div class="about-copy"><div class="eyebrow">ABOUT VINIVEX</div><h2>Good ideas deserve<br> <span class="gradient-text">good execution.</span></h2><p>Vinivex Studio is an emerging creative service brand focused on digital experiences and visual content. We work with students, creators, startups and growing brands to turn project ideas into polished outcomes.</p><a href="#contact" class="text-link">Start a conversation <span>↗</span></a></div>
       </div>
     </section>
 
     <section class="section wrap" id="faq">
-      <div class="section-heading reveal"><div><div class="eyebrow">GOOD TO KNOW</div><h2>Frequently asked<br><span class="muted">questions.</span></h2></div><p>Some quick answers before you send an enquiry.</p></div>
+      <div class="section-heading reveal"><div><div class="eyebrow">GOOD TO KNOW</div><h2>Frequently asked<br> <span class="muted">questions.</span></h2></div><p>Some quick answers before you send an enquiry.</p></div>
       <div class="faq-list">
         <details class="faq-item"><summary>How do I request a service?<span>+</span></summary><p>Use the enquiry form below or email us with your requirements. We'll discuss the scope and quotation with you.</p></details>
         <details class="faq-item"><summary>How is pricing decided?<span>+</span></summary><p>Pricing is custom. It depends on the service, project scope, complexity and agreed deliverables. A quote is shared after discussion.</p></details>
@@ -125,70 +144,41 @@
     </section>
 
     <section class="contact-section" id="contact">
-  <div class="wrap section contact-grid">
-    <div class="contact-copy reveal"><div class="eyebrow">LET'S MAKE IT HAPPEN</div><h2>Have an idea?<br><span class="gradient-text">Let's talk.</span></h2><p>Tell us what you're working on. We'll review your enquiry and discuss the next steps.</p>
-      <div class="contact-direct"><span class="contact-icon">✉</span><div><small>EMAIL</small><a id="email-display" href="mailto:vineetkrishnaswain@gmail.com">vineetkrishnaswain@gmail.com</a><button class="copy-email" type="button" id="copy-email">Copy email</button></div></div>
-    </div>
-    <form class="enquiry-form reveal" id="enquiry-form">
-      <div class="form-heading"><span>PROJECT ENQUIRY</span><small>* Required fields</small></div>
-      
-      <label>Full name *<input name="name" autocomplete="name" required placeholder="Your name"></label>
-      
-      <label>Email address *<input type="email" name="email" id="enquiry-email" autocomplete="email" required placeholder="you@example.com"></label>
-
-      <!-- NEW: OTP ROW -->
-      <div class="otp-row" style="display:flex; gap:10px; align-items:flex-end;">
-        <label style="flex:1;">Email OTP *<input type="text" name="otp" id="enquiry-otp" inputmode="numeric" maxlength="6" placeholder="Enter 6-digit OTP" required></label>
-        <button type="button" class="button button-primary" id="send-otp-btn" style="white-space:nowrap; margin-bottom:2px;">Send OTP</button>
+      <div class="wrap section contact-grid">
+        <div class="contact-copy reveal"><div class="eyebrow">LET'S MAKE IT HAPPEN</div><h2>Have an idea?<br><span class="gradient-text">Let's talk.</span></h2><p>Tell us what you're working on. We'll review your enquiry and discuss the next steps.</p>
+          <div class="contact-direct"><span class="contact-icon">✉</span><div><small>EMAIL</small><a id="email-display" href="mailto:vineetkrishnaswain@gmail.com">vineetkrishnaswain@gmail.com</a><button class="copy-email" type="button" id="copy-email">Copy email</button></div></div>
+        </div>
+        <form class="enquiry-form reveal" id="enquiry-form">
+          <div class="form-heading"><span>PROJECT ENQUIRY</span><small>* Required fields</small></div>
+          <label>Full name *<input name="name" autocomplete="name" required placeholder="Your name"></label>
+          <label>Email address *<input type="email" name="email" id="enquiry-email" autocomplete="email" required placeholder="you@example.com"></label>
+          <div class="otp-row" style="display:flex; gap:10px; align-items:flex-end;">
+            <label style="flex:1;">Email OTP *<input type="text" name="otp" id="enquiry-otp" inputmode="numeric" maxlength="6" placeholder="Enter 6-digit OTP" required></label>
+            <button type="button" class="button button-primary" id="send-otp-btn" style="white-space:nowrap; margin-bottom:2px;">Send OTP</button>
+          </div>
+          <p class="file-note" id="otp-note" style="margin-top:6px;">Click Send OTP to verify your email.</p>
+          <label>Service required *
+            <select name="service" required><option value="">Choose a service</option><option>Website Development</option><option>Website Design</option><option>Graphic Design</option><option>Photo Editing</option><option>Video Editing</option><option>YouTube Thumbnails</option><option>Other / Not sure</option></select>
+          </label>
+          <label>Project description *<textarea name="description" rows="5" required placeholder="Tell us about your idea, goals and requirements..."></textarea></label>
+          <label>Phone number (optional)<input name="phone" type="tel" autocomplete="tel" placeholder="Your phone number"></label>
+          <label>Reference files (optional)<input name="references" type="file" id="reference-files" multiple accept="image/*,.pdf,.doc,.docx,.zip"></label>
+          <p class="file-note" id="file-note">Files will be uploaded securely with your enquiry.</p>
+          <label class="consent"><input type="checkbox" name="consent" required><span>I agree that my details may be used to respond to this enquiry. *</span></label>
+          <button class="button button-primary submit-button" type="submit">Verify & Submit Enquiry <span>↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite">We'll send a 6-digit OTP to your email to confirm your enquiry.</p>
+        </form>
       </div>
-      <p class="file-note" id="otp-note" style="margin-top:6px;">Click Send OTP to verify your email.</p>
-      <!-- END OTP -->
+    </section>
 
-      <label>Service required *
-        <select name="service" required><option value="">Choose a service</option><option>Website Development</option><option>Website Design</option><option>Graphic Design</option><option>Photo Editing</option><option>Video Editing</option><option>YouTube Thumbnails</option><option>Other / Not sure</option></select>
-      </label>
-      <label>Project description *<textarea name="description" rows="5" required placeholder="Tell us about your idea, goals and requirements..."></textarea></label>
-      <label>Phone number (optional)<input name="phone" type="tel" autocomplete="tel" placeholder="Your phone number"></label>
-      <label>Reference files (optional)<input name="references" type="file" id="reference-files" multiple accept="image/*,.pdf,.doc,.docx,.zip"></label>
-      <p class="file-note" id="file-note">Files will be uploaded securely with your enquiry.</p>
-      <label class="consent"><input type="checkbox" name="consent" required><span>I agree that my details may be used to respond to this enquiry. *</span></label>
-      
-      <button class="button button-primary submit-button" type="submit">Verify & Submit Enquiry <span>↗</span></button>
-      <p class="form-status" id="form-status" role="status" aria-live="polite">We'll send a 6-digit OTP to your email to confirm your enquiry.</p>
-    </form>
-  </div>
-</section>
-
-<script>
-const API_URL = "YOUR_WEB_APP_URL"; // <-- Paste Apps Script Web App URL here
-let otpCooldown = null;
-
-document.getElementById('send-otp-btn').addEventListener('click', async () => {
-  const email = document.getElementById('enquiry-email').value.trim();
-  const status = document.getElementById('form-status');
-  const note = document.getElementById('otp-note');
-  const btn = document.getElementById('send-otp-btn');
-  if (!email || !email.includes('@')) { status.textContent = "Please enter a valid email first."; return; }
-  
-  btn.disabled = true;
-  status.textContent = "Sending OTP...";
-  try {
-    await fetch(API_URL, { method: 'POST', body: JSON.stringify({ action: 'sendOTP', email }) });
-    status.textContent = "OTP sent to " + email + ". Check inbox / spam.";
-    let s = 60;
-    clearInterval(otpCooldown);
-    otpCooldown = setInterval(() => {
-      note.textContent = "Resend OTP in " + s + "s";
-      btn.textContent = "Resend OTP (" + s + ")";
-      if (s-- <= 0) { clearInterval(otpCooldown); note.textContent =
-  </main>
+</main>
 
   <footer class="footer">
-    <div class="wrap footer-main"><a class="brand" href="#top"><img class="brand-image-placeholder" src="assets/logo-placeholder.svg" alt="Add your logo"><span>VINIVEX<span class="brand-light"> STUDIO</span></span></a><p>Your Vision, Our Design.</p><div class="footer-links"><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#faq">FAQs</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div>
+    <div class="wrap footer-main"><a class="brand" href="#top"><img class="brand-image-placeholder" src="assets/logo-placeholder.svg" alt="Add your logo"><span>VINIVEX<span class="brand-light"> STUDIO</span></span></a><p>Your Vision, Our Design.</p><div class="footer-links"><a href="#services">Services</a> <a href="#work">Portfolio</a> <a href="#faq">FAQs</a> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a></div></div>
     <div class="wrap footer-bottom"><span>© <span id="year"></span> Vinivex Studio. All rights reserved.</span><span>Designed with intention.</span></div>
   </footer>
-
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
-</body>
+  <script src="enquiry.js"></script>
+<script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script></body>
 </html>
